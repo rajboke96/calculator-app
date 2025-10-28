@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/calculator.css">
+</head>
+<body>
+    <div id="cal-div">
+        <input type="text" id="output" />
+        <div id="cal-top-options">
+            <button id="b-ac" class="option-btn">AC</button>
+            <button id="b-del" class="option-btn">DEL</button>
+            <button id="b-r-lbracket" class="rbracket-btn option-btn" value="(">(</button>
+            <button id="b-r-rbracket" class="rbracket-btn option-btn" value=")">)</button>
+            <button id="b-plus" class="option-btn operator-btn" value="+">+</button>
+            <button id="b-minus" class="option-btn operator-btn" value="-">-</button>
+        </div>
+        <div id="operands">
+            <button id="b1" class="operand-btn" value="1">1</button>
+            <button id="b2" class="operand-btn" value="2">2</button>
+            <button id="b3" class="operand-btn" value="3">3</button>
+            <button id="b4" class="operand-btn" value="4">4</button>
+            <button id="b5" class="operand-btn" value="5">5</button>
+            <button id="b6" class="operand-btn" value="6">6</button>
+            <button id="b7" class="operand-btn" value="7">7</button>
+            <button id="b8" class="operand-btn" value="8">8</button>
+            <button id="b9" class="operand-btn" value="9">9</button>
+        </div>
+        <div id="cal-side-options">
+            <button id="b-mul" class="operator-btn" value="*">*</button>
+            <button id="b-div" class="operator-btn" value="/">/</button>
+            <button id="b-mod" class="operator-btn" value="%">%</button>
+        </div>
+        <div id="cal-bottom-options">
+            <button id="b-dot" class="operand-btn" value=".">.</button>
+            <button id="b0" class="operand-btn" value="0">0</button>
+            <button id="b-equals">=</button>
+        </div>
+    </div>
+    <script src="js/expression-eval.js"></script>
+    <script src="js/calculator.js"></script>
+</body>
+</html>

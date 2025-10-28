@@ -1,0 +1,74 @@
+#cal-div
+{
+    width: 200px;
+    border: 2px solid darkslategray;
+    box-shadow: 1px 1px gray;
+    display: grid;
+    grid-template-columns: 3fr 0.5fr;
+    grid-template-rows: 1fr 0.1fr 3fr;
+    background-color: lightgrey;
+}
+#cal-div>#output
+{
+    /* background-color: whitesmoke; */
+    border: 2px solid darkslategray;
+    padding: 10px;
+    grid-column-start: 1;
+    grid-column-end: 3;
+}
+#cal-top-options
+{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+}
+#cal-top-options>.option-btn
+{
+    padding: 5px;
+    margin: 2px;
+    box-shadow: 2px 2px lightslategray;
+}
+#cal-bottom-options
+{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-column-start: 1;
+    grid-column-end: 3;
+}
+#cal-bottom-options>button
+{
+    padding: 10px;
+    margin: 2px;
+}
+#cal-bottom-options>#b-equals
+{
+    background-color: blue;
+    color: whitesmoke;
+}
+#cal-div>#operands
+{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+#cal-div>#cal-side-options
+{
+    grid-column-start: 2;
+    grid-column-end: 3;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+.operand-btn
+{
+    padding: 10px;
+    margin: 2px;
+    box-shadow: 2px 2px lightslategray;
+}
+.operator-btn
+{
+    padding: 5px;
+    margin: 2px;
+    box-shadow: 2px 2px lightslategray;
+}
